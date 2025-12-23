@@ -1,0 +1,1500 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/23/2025 1:35:39 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="LAPTOP-6AAH8T5A"
+  DTS:CreatorName="LAPTOP-6AAH8T5A\joke_"
+  DTS:DTSID="{A3FFF6C8-5913-446F-AEBB-A16F82EFDB68}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1010.2"
+  DTS:LocaleID="2067"
+  DTS:ObjectName="Package"
+  DTS:PackageType="5"
+  DTS:VersionBuild="9"
+  DTS:VersionGUID="{71308D49-8736-4C22-B38F-5698C1F6FF27}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[LAPTOP-6AAH8T5A.SSIS_Playground.sa]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{1063D129-2157-4043-9AD4-983E9BF3AFE0}"
+      DTS:ObjectName="LAPTOP-6AAH8T5A.SSIS_Playground.sa">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=LAPTOP-6AAH8T5A;User ID=sa;Initial Catalog=SSIS_Playground;Provider=SQLOLEDB.1;Persist Security Info=True;Application Name=SSIS-Package-{1063D129-2157-4043-9AD4-983E9BF3AFE0}LAPTOP-6AAH8T5A.SSIS_Playground.sa;Auto Translate=False;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAFz0NV7NTo02aJTrW39e/0wAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABbL132JsDWC0srOh0zVpMRDXOn6ZvNxf55wUiEgt1cuAAAAAAOgAAAAAIAACAAAACkRZ7wvq/Y7Hh1LhPuKPA7eon293MVScDS8Rhf20Z6ghAAAADE4Ws/ANdtr0JDRjKpvkOoQAAAAFXxnfwenEYzEOK5w9mvEzRzp3xdmPxwK4vXFhYpYOMM5RooIAsRfdf3IaMas8phE7NJ1me3DsIbqkhl+uXiQ5w</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[StatBel_Bevolkingsdata_2025]"
+      DTS:CreationName="FLATFILE"
+      DTS:Description="Bevolking naar woonplaats, nationaliteit, burgerlijke staat, leeftijd en geslacht"
+      DTS:DTSID="{88C02E35-5005-42B5-B616-92E4E773C333}"
+      DTS:ObjectName="StatBel_Bevolkingsdata_2025">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="2067"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="65001"
+          DTS:ConnectionString="D:\IMPORT_DATA\TF_SOC_POP_STRUCT_2025.txt">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="CD_REFNIS"
+              DTS:DTSID="{FA08D4C0-B239-4636-BEF1-479D81D1D148}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TX_DESCR_NL"
+              DTS:DTSID="{B1088838-D309-4375-9F25-9942DB5FFAB9}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TX_DESCR_FR"
+              DTS:DTSID="{91AF06AE-F266-4D7F-A52B-9B1D31247F51}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="CD_DSTR_REFNIS"
+              DTS:DTSID="{BD95F94C-2EE3-4ED3-A5F7-C151B99EFDDB}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TX_ADM_DSTR_DESCR_NL"
+              DTS:DTSID="{5C1CCAE6-A643-44F5-8C79-E8892713C43D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TX_ADM_DSTR_DESCR_FR"
+              DTS:DTSID="{3923EB5D-A1B1-4ADE-863F-1DE8B973E85D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="CD_PROV_REFNIS"
+              DTS:DTSID="{3A431600-58AF-4B0F-8A89-821F237AF02F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TX_PROV_DESCR_NL"
+              DTS:DTSID="{C5F9E316-0EAB-4A90-BC63-554DAD10BCCD}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TX_PROV_DESCR_FR"
+              DTS:DTSID="{C1EC31D8-544E-402C-96EB-033D16DF0126}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="CD_RGN_REFNIS"
+              DTS:DTSID="{93B29408-F6CE-4ECD-A838-B2B6B5613591}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TX_RGN_DESCR_NL"
+              DTS:DTSID="{8D354123-0671-483E-BDE5-2ADDC3A07760}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TX_RGN_DESCR_FR"
+              DTS:DTSID="{03AEF17B-7AA2-4C30-A9A2-D445345FA922}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="CD_SEX"
+              DTS:DTSID="{60B03965-B185-4D53-A604-071D2AABA81C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="CD_NATLTY"
+              DTS:DTSID="{186AD6C6-6F2C-471C-916D-4CAAF5A00A44}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TX_NATLTY_NL"
+              DTS:DTSID="{97398AF2-E971-4789-B5F5-1E78979DF7EF}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TX_NATLTY_FR"
+              DTS:DTSID="{2733EBE3-4D73-4DD6-8F59-9BC939892ED0}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="CD_CIV_STS"
+              DTS:DTSID="{D0959943-C63F-47CF-B123-D269F6BA218D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TX_CIV_STS_NL"
+              DTS:DTSID="{0091F742-9505-4D34-BB12-AF4194B006D9}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TX_CIV_STS_FR"
+              DTS:DTSID="{22EFF74A-40F0-490C-93F3-EC463CC14F7E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x007C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="CD_AGE"
+              DTS:DTSID="{B57E32B0-2FEB-486D-AF60-D34DA8D99CE2}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="MS_POPULATION"
+              DTS:DTSID="{71FDB95C-E376-4424-A2FF-9EC36BAA8AC2}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Merge into destination"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{B069ADE6-9FF0-4E60-88B1-4411E48BC305}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Merge into destination"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{1063D129-2157-4043-9AD4-983E9BF3AFE0}"
+          SQLTask:SqlStatementSource="-- Merge source rows (computed RowUUID) into target Bevolking; update existing rows and insert new ones&#xA;MERGE INTO SSIS_Playground.dbo.Bevolking AS T&#xA;USING (&#xA;    SELECT&#xA;        CONVERT(uniqueidentifier,&#xA;            SUBSTRING(&#xA;                HASHBYTES('SHA2_256',&#xA;                    CONCAT_WS('|',&#xA;                        COALESCE(CD_REFNIS,''), COALESCE(TX_DESCR_NL,''), COALESCE(TX_DESCR_FR,''),&#xA;                        COALESCE(CD_DSTR_REFNIS,''), COALESCE(TX_ADM_DSTR_DESCR_NL,''), COALESCE(TX_ADM_DSTR_DESCR_FR,''),&#xA;                        COALESCE(CD_PROV_REFNIS,''), COALESCE(TX_PROV_DESCR_NL,''), COALESCE(TX_PROV_DESCR_FR,''),&#xA;                        COALESCE(CD_RGN_REFNIS,''), COALESCE(TX_RGN_DESCR_NL,''), COALESCE(TX_RGN_DESCR_FR,''),&#xA;                        COALESCE(CD_SEX,''), COALESCE(CD_NATLTY,''), COALESCE(TX_NATLTY_NL,''), COALESCE(TX_NATLTY_FR,''),&#xA;                        COALESCE(CD_CIV_STS,''), COALESCE(TX_CIV_STS_NL,''), COALESCE(TX_CIV_STS_FR,''), COALESCE(CD_AGE,'')&#xA;                    )&#xA;                ), 1, 16&#xA;            )&#xA;        ) AS RowUUID,&#xA;        *&#xA;    FROM SSIS_Playground.dbo.Stage_Bevolking&#xA;) AS S (RowUUID, CD_REFNIS, TX_DESCR_NL, TX_DESCR_FR, CD_DSTR_REFNIS, TX_ADM_DSTR_DESCR_NL, TX_ADM_DSTR_DESCR_FR,&#xA;        CD_PROV_REFNIS, TX_PROV_DESCR_NL, TX_PROV_DESCR_FR, CD_RGN_REFNIS, TX_RGN_DESCR_NL, TX_RGN_DESCR_FR,&#xA;        CD_SEX, CD_NATLTY, TX_NATLTY_NL, TX_NATLTY_FR, CD_CIV_STS, TX_CIV_STS_NL, TX_CIV_STS_FR, CD_AGE, MS_POPULATION)&#xA;ON T.ROW_UUID = S.RowUUID&#xA;WHEN MATCHED THEN&#xA;    UPDATE SET&#xA;        T.CD_REFNIS = S.CD_REFNIS,&#xA;        T.TX_DESCR_NL = S.TX_DESCR_NL,&#xA;        T.TX_DESCR_FR = S.TX_DESCR_FR,&#xA;        T.CD_DSTR_REFNIS = S.CD_DSTR_REFNIS,&#xA;        T.TX_ADM_DSTR_DESCR_NL = S.TX_ADM_DSTR_DESCR_NL,&#xA;        T.TX_ADM_DSTR_DESCR_FR = S.TX_ADM_DSTR_DESCR_FR,&#xA;        T.CD_PROV_REFNIS = S.CD_PROV_REFNIS,&#xA;        T.TX_PROV_DESCR_NL = S.TX_PROV_DESCR_NL,&#xA;        T.TX_PROV_DESCR_FR = S.TX_PROV_DESCR_FR,&#xA;        T.CD_RGN_REFNIS = S.CD_RGN_REFNIS,&#xA;        T.TX_RGN_DESCR_NL = S.TX_RGN_DESCR_NL,&#xA;        T.TX_RGN_DESCR_FR = S.TX_RGN_DESCR_FR,&#xA;        T.CD_SEX = S.CD_SEX,&#xA;        T.CD_NATLTY = S.CD_NATLTY,&#xA;        T.TX_NATLTY_NL = S.TX_NATLTY_NL,&#xA;        T.TX_NATLTY_FR = S.TX_NATLTY_FR,&#xA;        T.CD_CIV_STS = S.CD_CIV_STS,&#xA;        T.TX_CIV_STS_NL = S.TX_CIV_STS_NL,&#xA;        T.TX_CIV_STS_FR = S.TX_CIV_STS_FR,&#xA;        T.CD_AGE = S.CD_AGE,&#xA;        T.MS_POPULATION = S.MS_POPULATION,&#xA;        T.DELETED_IND = 0,&#xA;        T.META_UPDATED = SYSUTCDATETIME()&#xA;WHEN NOT MATCHED BY TARGET THEN&#xA;    INSERT (ROW_UUID, CD_REFNIS, TX_DESCR_NL, TX_DESCR_FR, CD_DSTR_REFNIS, TX_ADM_DSTR_DESCR_NL, TX_ADM_DSTR_DESCR_FR,&#xA;            CD_PROV_REFNIS, TX_PROV_DESCR_NL, TX_PROV_DESCR_FR, CD_RGN_REFNIS, TX_RGN_DESCR_NL, TX_RGN_DESCR_FR,&#xA;            CD_SEX, CD_NATLTY, TX_NATLTY_NL, TX_NATLTY_FR, CD_CIV_STS, TX_CIV_STS_NL, TX_CIV_STS_FR, CD_AGE, MS_POPULATION,&#xA;            DELETED_IND, META_INSERTED, META_UPDATED)&#xA;    VALUES (S.RowUUID, S.CD_REFNIS, S.TX_DESCR_NL, S.TX_DESCR_FR, S.CD_DSTR_REFNIS, S.TX_ADM_DSTR_DESCR_NL, S.TX_ADM_DSTR_DESCR_FR,&#xA;            S.CD_PROV_REFNIS, S.TX_PROV_DESCR_NL, S.TX_PROV_DESCR_FR, S.CD_RGN_REFNIS, S.TX_RGN_DESCR_NL, S.TX_RGN_DESCR_FR,&#xA;            S.CD_SEX, S.CD_NATLTY, S.TX_NATLTY_NL, S.TX_NATLTY_FR, S.CD_CIV_STS, S.TX_CIV_STS_NL, S.TX_CIV_STS_FR, S.CD_AGE, S.MS_POPULATION,&#xA;            0, SYSUTCDATETIME(), SYSUTCDATETIME())&#xA;WHEN NOT MATCHED BY SOURCE THEN&#xA;    UPDATE SET T.DELETED_IND = 1;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Populate Staging"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{F9A6F914-6189-414A-8CB0-09D0746B4A98}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Populate Staging"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Populate Staging\Bevolking_StatBel"
+              componentClassID="Microsoft.FlatFileSource"
+              contactInfo="Flat File Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Bevolking_StatBel"
+              localeId="2067"
+              name="Bevolking_StatBel"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether zero-length columns are treated as null."
+                  name="RetainNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of an output column containing the file name. If no name is specified, no output column containing the file name will be generated."
+                  name="FileNameColumnName"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Populate Staging\Bevolking_StatBel.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[StatBel_Bevolkingsdata_2025]"
+                  connectionManagerRefId="Package.ConnectionManagers[StatBel_Bevolkingsdata_2025]"
+                  name="FlatFileConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output]"
+                  name="Flat File Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_REFNIS]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[CD_REFNIS]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_REFNIS]"
+                      name="CD_REFNIS"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_DESCR_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_DESCR_NL]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_DESCR_NL]"
+                      name="TX_DESCR_NL"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_DESCR_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_DESCR_FR]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_DESCR_FR]"
+                      name="TX_DESCR_FR"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_DSTR_REFNIS]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[CD_DSTR_REFNIS]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_DSTR_REFNIS]"
+                      name="CD_DSTR_REFNIS"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_ADM_DSTR_DESCR_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_ADM_DSTR_DESCR_NL]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_ADM_DSTR_DESCR_NL]"
+                      name="TX_ADM_DSTR_DESCR_NL"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_ADM_DSTR_DESCR_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_ADM_DSTR_DESCR_FR]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_ADM_DSTR_DESCR_FR]"
+                      name="TX_ADM_DSTR_DESCR_FR"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_PROV_REFNIS]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[CD_PROV_REFNIS]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_PROV_REFNIS]"
+                      name="CD_PROV_REFNIS"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_PROV_DESCR_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_PROV_DESCR_NL]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_PROV_DESCR_NL]"
+                      name="TX_PROV_DESCR_NL"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_PROV_DESCR_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_PROV_DESCR_FR]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_PROV_DESCR_FR]"
+                      name="TX_PROV_DESCR_FR"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_RGN_REFNIS]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[CD_RGN_REFNIS]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_RGN_REFNIS]"
+                      name="CD_RGN_REFNIS"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_RGN_DESCR_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_RGN_DESCR_NL]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_RGN_DESCR_NL]"
+                      name="TX_RGN_DESCR_NL"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_RGN_DESCR_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_RGN_DESCR_FR]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_RGN_DESCR_FR]"
+                      name="TX_RGN_DESCR_FR"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_SEX]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[CD_SEX]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_SEX]"
+                      name="CD_SEX"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_NATLTY]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[CD_NATLTY]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_NATLTY]"
+                      name="CD_NATLTY"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_NATLTY_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_NATLTY_NL]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_NATLTY_NL]"
+                      name="TX_NATLTY_NL"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_NATLTY_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_NATLTY_FR]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_NATLTY_FR]"
+                      name="TX_NATLTY_FR"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_CIV_STS]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[CD_CIV_STS]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_CIV_STS]"
+                      name="CD_CIV_STS"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_CIV_STS_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_CIV_STS_NL]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_CIV_STS_NL]"
+                      name="TX_CIV_STS_NL"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_CIV_STS_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_CIV_STS_FR]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_CIV_STS_FR]"
+                      name="TX_CIV_STS_FR"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_AGE]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[CD_AGE]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_AGE]"
+                      name="CD_AGE"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[MS_POPULATION]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[MS_POPULATION]"
+                      length="50"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[MS_POPULATION]"
+                      name="MS_POPULATION"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[CD_REFNIS]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CD_REFNIS" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_DESCR_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_DESCR_NL" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_DESCR_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_DESCR_FR" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[CD_DSTR_REFNIS]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CD_DSTR_REFNIS" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_ADM_DSTR_DESCR_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_ADM_DSTR_DESCR_NL" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_ADM_DSTR_DESCR_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_ADM_DSTR_DESCR_FR" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[CD_PROV_REFNIS]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CD_PROV_REFNIS" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_PROV_DESCR_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_PROV_DESCR_NL" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_PROV_DESCR_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_PROV_DESCR_FR" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[CD_RGN_REFNIS]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CD_RGN_REFNIS" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_RGN_DESCR_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_RGN_DESCR_NL" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_RGN_DESCR_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_RGN_DESCR_FR" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[CD_SEX]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CD_SEX" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[CD_NATLTY]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CD_NATLTY" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_NATLTY_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_NATLTY_NL" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_NATLTY_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_NATLTY_FR" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[CD_CIV_STS]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CD_CIV_STS" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_CIV_STS_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_CIV_STS_NL" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[TX_CIV_STS_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_CIV_STS_FR" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[CD_AGE]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CD_AGE" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].ExternalColumns[MS_POPULATION]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="MS_POPULATION" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Error Output]"
+                  isErrorOut="true"
+                  name="Flat File Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      codePage="65001"
+                      dataType="text"
+                      description="Flat File Source Error Output Column"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      name="Flat File Source Error Output Column" />
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Populate Staging\Stage Bevolking"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="Stage Bevolking"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[Stage_Bevolking]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">65001</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">true</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Populate Staging\Stage Bevolking.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[LAPTOP-6AAH8T5A.SSIS_Playground.sa]"
+                  connectionManagerRefId="Package.ConnectionManagers[LAPTOP-6AAH8T5A.SSIS_Playground.sa]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[CD_REFNIS]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="CD_REFNIS"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[CD_REFNIS]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_REFNIS]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[TX_DESCR_NL]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="TX_DESCR_NL"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_DESCR_NL]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_DESCR_NL]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[TX_DESCR_FR]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="TX_DESCR_FR"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_DESCR_FR]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_DESCR_FR]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[CD_DSTR_REFNIS]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="CD_DSTR_REFNIS"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[CD_DSTR_REFNIS]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_DSTR_REFNIS]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[TX_ADM_DSTR_DESCR_NL]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="TX_ADM_DSTR_DESCR_NL"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_ADM_DSTR_DESCR_NL]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_ADM_DSTR_DESCR_NL]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[TX_ADM_DSTR_DESCR_FR]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="TX_ADM_DSTR_DESCR_FR"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_ADM_DSTR_DESCR_FR]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_ADM_DSTR_DESCR_FR]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[CD_PROV_REFNIS]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="CD_PROV_REFNIS"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[CD_PROV_REFNIS]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_PROV_REFNIS]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[TX_PROV_DESCR_NL]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="TX_PROV_DESCR_NL"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_PROV_DESCR_NL]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_PROV_DESCR_NL]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[TX_PROV_DESCR_FR]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="TX_PROV_DESCR_FR"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_PROV_DESCR_FR]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_PROV_DESCR_FR]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[CD_RGN_REFNIS]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="CD_RGN_REFNIS"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[CD_RGN_REFNIS]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_RGN_REFNIS]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[TX_RGN_DESCR_NL]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="TX_RGN_DESCR_NL"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_RGN_DESCR_NL]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_RGN_DESCR_NL]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[TX_RGN_DESCR_FR]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="TX_RGN_DESCR_FR"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_RGN_DESCR_FR]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_RGN_DESCR_FR]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[CD_SEX]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="CD_SEX"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[CD_SEX]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_SEX]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[CD_NATLTY]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="CD_NATLTY"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[CD_NATLTY]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_NATLTY]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[TX_NATLTY_NL]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="TX_NATLTY_NL"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_NATLTY_NL]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_NATLTY_NL]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[TX_NATLTY_FR]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="TX_NATLTY_FR"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_NATLTY_FR]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_NATLTY_FR]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[CD_CIV_STS]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="CD_CIV_STS"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[CD_CIV_STS]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_CIV_STS]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[TX_CIV_STS_NL]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="TX_CIV_STS_NL"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_CIV_STS_NL]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_CIV_STS_NL]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[TX_CIV_STS_FR]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="TX_CIV_STS_FR"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_CIV_STS_FR]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[TX_CIV_STS_FR]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[CD_AGE]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="CD_AGE"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[CD_AGE]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[CD_AGE]" />
+                    <inputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].Columns[MS_POPULATION]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="MS_POPULATION"
+                      externalMetadataColumnId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[MS_POPULATION]"
+                      lineageId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output].Columns[MS_POPULATION]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[CD_REFNIS]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CD_REFNIS" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_DESCR_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_DESCR_NL" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_DESCR_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_DESCR_FR" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[CD_DSTR_REFNIS]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CD_DSTR_REFNIS" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_ADM_DSTR_DESCR_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_ADM_DSTR_DESCR_NL" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_ADM_DSTR_DESCR_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_ADM_DSTR_DESCR_FR" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[CD_PROV_REFNIS]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CD_PROV_REFNIS" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_PROV_DESCR_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_PROV_DESCR_NL" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_PROV_DESCR_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_PROV_DESCR_FR" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[CD_RGN_REFNIS]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CD_RGN_REFNIS" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_RGN_DESCR_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_RGN_DESCR_NL" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_RGN_DESCR_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_RGN_DESCR_FR" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[CD_SEX]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CD_SEX" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[CD_NATLTY]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CD_NATLTY" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_NATLTY_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_NATLTY_NL" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_NATLTY_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_NATLTY_FR" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[CD_CIV_STS]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CD_CIV_STS" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_CIV_STS_NL]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_CIV_STS_NL" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[TX_CIV_STS_FR]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="TX_CIV_STS_FR" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[CD_AGE]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CD_AGE" />
+                    <externalMetadataColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input].ExternalColumns[MS_POPULATION]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="MS_POPULATION" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Populate Staging\Stage Bevolking.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Populate Staging\Stage Bevolking.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Populate Staging\Stage Bevolking.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Populate Staging\Stage Bevolking.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Populate Staging.Paths[Flat File Source Output]"
+              endId="Package\Populate Staging\Stage Bevolking.Inputs[OLE DB Destination Input]"
+              name="Flat File Source Output"
+              startId="Package\Populate Staging\Bevolking_StatBel.Outputs[Flat File Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Truncate staging"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{9928F1E4-C454-4AA8-A406-0E9FFBDAE26D}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Truncate staging"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{1063D129-2157-4043-9AD4-983E9BF3AFE0}"
+          SQLTask:SqlStatementSource="TRUNCATE TABLE dbo.Stage_Bevolking" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{F6408486-6A4F-40A1-AD30-D32CB4459ED7}"
+      DTS:From="Package\Truncate staging"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\Populate Staging" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{966966DB-BFEF-4196-8E85-F16437E4266C}"
+      DTS:From="Package\Populate Staging"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 1"
+      DTS:To="Package\Merge into destination" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="163,42"
+          Id="Package\Populate Staging"
+          TopLeft="205,141" />
+        <NodeLayout
+          Size="170,42"
+          Id="Package\Truncate staging"
+          TopLeft="197,48" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="284.25,90">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,51"
+              Start="0,0"
+              End="0,43.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,43.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="187,42"
+          Id="Package\Merge into destination"
+          TopLeft="191,231" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 1]"
+          TopLeft="285.5,183">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,48"
+              Start="0,0"
+              End="0,40.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,40.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Populate Staging">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="168,42"
+          Id="Package\Populate Staging\Bevolking_StatBel"
+          TopLeft="363,236" />
+        <NodeLayout
+          Size="158,42"
+          Id="Package\Populate Staging\Stage Bevolking"
+          TopLeft="697,236" />
+        <EdgeLayout
+          Id="Package\Populate Staging.Paths[Flat File Source Output]"
+          TopLeft="531,257">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="166,0"
+              Start="0,0"
+              End="158.5,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="158.5,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Populate Staging\Stage Bevolking">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
